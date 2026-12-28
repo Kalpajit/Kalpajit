@@ -25,10 +25,10 @@ A builder here! Passionate about building software, math utilities, and interact
 
 - **[Blackbird](https://github.com/Vayu-Dynamics/Blackbird)** — Modular, agent-controlled CAD/CAE physics engine (Rust kernel + mods) that runs on weak laptops.
 - **[IBVAP-rs](https://github.com/Kalpajit/IBVAP-rs)** — Border-surveillance video analytics system rewritten in Rust.
-- **[Pink](https://github.com/Kalpajit/Pink)** — A modern, fast, and beautiful file manager for Windows, built with Tauri.
+- **[Pink](https://github.com/Kalpajit/Pink)** — Xbox DirectX 12.x to DirectX 12 translation layer.
 - **[HvEfi](https://github.com/Kalpajit/HvEfi)** — Intel VT-x Type-1 EFI DXE hypervisor: VMX, EPT, and VMCALL-based communication.
 - **[IBVAP-App](https://github.com/Kalpajit/IBVAP-App)** — Intelligent Video Analytics Platform (Flutter-based).
-- **[Simulation_main-main](https://github.com/Kalpajit/Simulation_main-main)** — Physics and mathematics simulation project.
+- **[LeetCode-Solutions](https://github.com/Kalpajit/LeetCode-Solutions)** — Solutions to LeetCode problems I have solved.
 - **[steller-challenge](https://github.com/Kalpajit/steller-challenge)** — Stellar challenge submission.
 - **[MathswithSD](https://github.com/Kalpajit/MathswithSD)** — Interactive math platform.
 - **[math-app-backend](https://github.com/Kalpajit/math-app-backend)** — Backend services for the math app.
