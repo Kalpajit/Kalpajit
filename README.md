@@ -24,15 +24,15 @@ A builder here! Passionate about building software, math utilities, and interact
 ### Projects
 
 - **[Blackbird](https://github.com/Vayu-Dynamics/Blackbird)** — Modular, agent-controlled CAD/CAE physics engine (Rust kernel + mods) that runs on weak laptops.
-- **[IBVAP-rs](https://github.com/Kalpajit0406/IBVAP-rs)** — Border-surveillance video analytics system rewritten in Rust.
-- **[Pink](https://github.com/Kalpajit0406/Pink)** — A modern, fast, and beautiful file manager for Windows, built with Tauri.
-- **[HvEfi](https://github.com/Kalpajit0406/HvEfi)** — Intel VT-x Type-1 EFI DXE hypervisor: VMX, EPT, and VMCALL-based communication.
-- **[IBVAP-App](https://github.com/Kalpajit0406/IBVAP-App)** — Intelligent Video Analytics Platform (Flutter-based).
-- **[Simulation_main-main](https://github.com/Kalpajit0406/Simulation_main-main)** — Physics and mathematics simulation project.
-- **[steller-challenge](https://github.com/Kalpajit0406/steller-challenge)** — Stellar challenge submission.
-- **[MathswithSD](https://github.com/Kalpajit0406/MathswithSD)** — Interactive math platform.
-- **[math-app-backend](https://github.com/Kalpajit0406/math-app-backend)** — Backend services for the math app.
-- **[Mathswithsd_admin](https://github.com/Kalpajit0406/Mathswithsd_admin)** — Admin app for the math platform.
+- **[IBVAP-rs](https://github.com/Kalpajit/IBVAP-rs)** — Border-surveillance video analytics system rewritten in Rust.
+- **[Pink](https://github.com/Kalpajit/Pink)** — A modern, fast, and beautiful file manager for Windows, built with Tauri.
+- **[HvEfi](https://github.com/Kalpajit/HvEfi)** — Intel VT-x Type-1 EFI DXE hypervisor: VMX, EPT, and VMCALL-based communication.
+- **[IBVAP-App](https://github.com/Kalpajit/IBVAP-App)** — Intelligent Video Analytics Platform (Flutter-based).
+- **[Simulation_main-main](https://github.com/Kalpajit/Simulation_main-main)** — Physics and mathematics simulation project.
+- **[steller-challenge](https://github.com/Kalpajit/steller-challenge)** — Stellar challenge submission.
+- **[MathswithSD](https://github.com/Kalpajit/MathswithSD)** — Interactive math platform.
+- **[math-app-backend](https://github.com/Kalpajit/math-app-backend)** — Backend services for the math app.
+- **[Mathswithsd_admin](https://github.com/Kalpajit/Mathswithsd_admin)** — Admin app for the math platform.
 
 </td>
 <td width="45%" valign="top" align="center">
@@ -50,4 +50,4 @@ A builder here! Passionate about building software, math utilities, and interact
 ## Contact me
 
 - Gmail: [kalpajitbepary@gmail.com](mailto:kalpajitbepary@gmail.com)
-- GitHub: [@Kalpajit0406](https://github.com/Kalpajit0406)
+- GitHub: [@Kalpajit](https://github.com/Kalpajit)
